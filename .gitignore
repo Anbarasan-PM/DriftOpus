@@ -1,0 +1,17 @@
+# Python cache and test artifacts
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Generated report artifacts
+examples/generated_reports/
+
+# Exclude folders requested by the user
+driftguard/distances/
+driftguard/reporting/
